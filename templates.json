@@ -1,0 +1,7 @@
+{
+  "leave": "Dear [Name],\nI would like to request leave from [date] to [date] due to [reason]. I will make sure my work is covered. Kindly approve.\nRegards,\n[Your Name]",
+  "apology": "Dear [Name],\nI sincerely apologize for [issue]. It will not happen again. Thank you for your understanding.\nRegards,\n[Your Name]",
+  "thanks": "Dear [Name],\nThank you so much for [reason]. I really appreciate your support.\nBest regards,\n[Your Name]",
+  "meeting_confirm": "Dear [Name],\nThank you for the invitation. I confirm my availability for the meeting on [date] at [time].\nRegards,\n[Your Name]",
+  "abbu_khiyal": "سلام ابو! آپ کیسے ہیں؟ میں نے سوچا آپ کی خیریت دریافت کر لوں۔ اپنا خیال رکھیے گا۔"
+}

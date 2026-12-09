@@ -1,0 +1,7 @@
+# Yeh files GitHub par NAHI jaayengi
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml

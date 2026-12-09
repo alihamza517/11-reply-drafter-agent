@@ -1,0 +1,7 @@
+[
+  {"name": "Mr. Kamran", "relation": "Boss (office manager)", "tone": "formal", "language": "English"},
+  {"name": "Miss Saima", "relation": "Teacher", "tone": "formal aur izzat wala", "language": "English"},
+  {"name": "Usman", "relation": "Bachpan ka dost", "tone": "friendly, mazaaqiya", "language": "Roman Urdu"},
+  {"name": "Ammi", "relation": "Walida", "tone": "pyaar aur izzat wala", "language": "Urdu"},
+  {"name": "ABC Traders", "relation": "Client", "tone": "professional", "language": "English"}
+]
